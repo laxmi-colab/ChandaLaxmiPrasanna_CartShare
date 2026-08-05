@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Login Card */
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+h1{
+    font-weight:bold;
+}
+
+.btn{
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+/* Room Page */
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+.item-card{
+    background:#fff;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.3s;
+    margin-bottom:20px;
+}
+
+.item-card:hover{
+    transform:translateY(-5px);
+}
+
+.item-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.cart-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.activity-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    max-height:300px;
+    overflow-y:auto;
+}
+
+.activity-box ul{
+    padding-left:20px;
+}
+
+.activity-box li{
+    margin-bottom:10px;
+}
+
+/* Receipt */
+
+.receipt{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.receipt table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.receipt th,
+.receipt td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+.receipt th{
+    background:#0d6efd;
+    color:#fff;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card{
+    margin:20px;
+}
+
+.item-card img{
+    height:150px;
+}
+
+.cart-box,
+.activity-box{
+    margin-top:20px;
+}
+
+}
+
+/* Print */
+
+@media print{
+
+body{
+    background:#fff;
+}
+
+button,
+.navbar{
+    display:none;
+}
+
+.receipt{
+    box-shadow:none;
+    border:none;
+}
+
+}
